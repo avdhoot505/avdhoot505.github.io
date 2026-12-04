@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avdhoot | Developer Portfolio</title>
+<meta name="description" content="Portfolio of Avdhoot — software engineer.">
+<link rel="icon" href="https://avatars.githubusercontent.com/avdhoot505">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>
+  try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+</head>
+<body>
+<div class="glow" aria-hidden="true"></div>
+
+<header class="nav">
+  <a href="#top" class="logo mono">&lt;<span id="logoName">dev</span> /&gt;</a>
+  <nav id="menu">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#awards">Awards</a>
+    <a href="#recommendations">Recommendations</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="nav-actions">
+    <button id="themeBtn" class="icon-btn" aria-label="Toggle theme">◐</button>
+    <button id="menuBtn" class="icon-btn burger" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text reveal">
+      <p class="mono accent">Hi, my name is</p>
+      <h1 id="heroName">…</h1>
+      <h2 class="typed"><span id="typed"></span><span class="caret">|</span></h2>
+      <p id="tagline" class="muted lead"></p>
+      <div class="cta">
+        <a href="#projects" class="btn primary">View my work</a>
+        <a href="#contact" class="btn">Get in touch</a>
+        <a id="resumeBtn" class="btn ghost" target="_blank" rel="noopener" hidden>Resume ↓</a>
+      </div>
+      <div id="socials" class="socials"></div>
+    </div>
+    <div class="hero-img reveal">
+      <div class="avatar-ring"><img id="avatar" alt="Profile photo"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section reveal">
+    <h3 class="title"><span class="mono accent">01.</span> About me</h3>
+    <div class="about-grid">
+      <div id="aboutText"></div>
+      <div id="stats" class="stats"></div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section reveal">
+    <h3 class="title"><span class="mono accent">02.</span> Skills</h3>
+    <div id="skillGrid" class="skill-grid"></div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section reveal">
+    <h3 class="title"><span class="mono accent">03.</span> Experience &amp; Education</h3>
+    <div class="timeline" id="timeline"></div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section reveal">
+    <h3 class="title"><span class="mono accent">04.</span> Projects</h3>
+    <div id="filters" class="filters"></div>
+    <div id="projectGrid" class="project-grid"></div>
+    <p class="center"><a id="moreRepos" class="btn ghost" target="_blank" rel="noopener">See all on GitHub →</a></p>
+  </section>
+
+  <!-- AWARDS & FEEDBACK -->
+  <section id="awards" class="section reveal">
+    <h3 class="title"><span class="mono accent">05.</span> Awards &amp; Feedback</h3>
+    <div id="awardGrid" class="award-grid"></div>
+    <div id="feedbackList"></div>
+  </section>
+
+  <!-- RECOMMENDATIONS -->
+  <section id="recommendations" class="section reveal">
+    <h3 class="title"><span class="mono accent">06.</span> Recommendations</h3>
+    <div id="recoGrid" class="reco-grid"></div>
+  </section>
+
+  <dialog id="lightbox"><img alt=""><button class="icon-btn" aria-label="Close">✕</button></dialog>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact reveal">
+    <p class="mono accent">07. What's next?</p>
+    <h3 class="big">Get in touch</h3>
+    <p class="muted">Open to Technical Architect and senior engineering leadership roles in AI, privacy and cloud-native platforms. Whether you have an opportunity, a question, or just want to say hi — let's connect on LinkedIn.</p>
+    <div id="contactLinks" class="cta center-row"></div>
+  </section>
+</main>
+
+<footer class="footer muted mono">
+  <span>© <span id="year"></span> <span id="footName"></span></span> · built with HTML, CSS &amp; JS · hosted on GitHub Pages
+</footer>
+
+<script src="data.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
