@@ -1,0 +1,86 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1584px; height: 396px; overflow: hidden; }
+  body {
+    font-family: Inter, sans-serif; color: #e6e9f5; position: relative;
+    background:
+      radial-gradient(ellipse 600px 380px at 78% 30%, rgba(124,140,255,.28), transparent 70%),
+      radial-gradient(ellipse 500px 300px at 30% 110%, rgba(100,255,218,.12), transparent 70%),
+      linear-gradient(120deg, #070b18 0%, #0b1226 55%, #101a3a 100%);
+  }
+  /* neural network background */
+  svg.net { position: absolute; inset: 0; }
+  .grid {
+    position: absolute; inset: 0; opacity: .25;
+    background-image: linear-gradient(rgba(124,140,255,.15) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(124,140,255,.15) 1px, transparent 1px);
+    background-size: 44px 44px;
+    mask-image: linear-gradient(90deg, transparent 0%, #000 45%, #000 100%);
+  }
+  .content {
+    position: absolute; right: 90px; top: 50%; transform: translateY(-50%);
+    width: 860px; text-align: right;
+  }
+  .kicker { font-family: "JetBrains Mono", monospace; color: #64ffda; font-size: 20px; letter-spacing: .5px; }
+  h1 {
+    font-size: 72px; font-weight: 800; line-height: 1.05; margin: 10px 0 18px;
+    background: linear-gradient(90deg, #ffffff 0%, #c9d1ff 55%, #64ffda 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .chips { display: flex; gap: 12px; justify-content: flex-end; flex-wrap: wrap; }
+  .chip {
+    font-family: "JetBrains Mono", monospace; font-weight: 600; font-size: 17px;
+    padding: 8px 15px; border-radius: 999px; color: #64ffda;
+    background: rgba(100,255,218,.08); border: 1.5px solid rgba(100,255,218,.35);
+  }
+  .chip.alt { color: #aeb8ff; background: rgba(124,140,255,.10); border-color: rgba(124,140,255,.45); }
+  .at { margin-top: 24px; display: flex; justify-content: flex-end; align-items: center; gap: 14px; font-size: 20px; color: #9aa3c0; }
+  .logo { background: #fff; border-radius: 12px; padding: 10px 18px; display: flex; align-items: center; box-shadow: 0 6px 24px rgba(0,0,0,.35); }
+  .logo img { height: 34px; display: block; }
+</style></head>
+<body>
+  <div class="grid"></div>
+  <svg class="net" viewBox="0 0 1584 396" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <radialGradient id="n"><stop offset="0" stop-color="#64ffda"/><stop offset="1" stop-color="#64ffda" stop-opacity="0"/></radialGradient>
+    </defs>
+    <g transform="translate(-130 0)"><g stroke="rgba(124,140,255,.35)" stroke-width="1.2" fill="none">
+      <!-- layer links (left side, subtle, behind photo area kept clean-ish) -->
+      <path d="M470 70 L560 140 L470 210 L560 280 L470 340"/>
+      <path d="M470 70 L560 280 M470 210 L560 140 M470 340 L560 140"/>
+      <path d="M560 140 L650 90 M560 140 L650 200 M560 280 L650 200 M560 280 L650 320 M560 140 L650 320 M560 280 L650 90"/>
+      <path d="M650 90 L720 160 M650 200 L720 160 M650 320 L720 160 M650 200 L720 260 M650 320 L720 260 M650 90 L720 260"/>
+    </g>
+    <g fill="#7c8cff">
+      <circle cx="470" cy="70" r="5"/><circle cx="470" cy="210" r="5"/><circle cx="470" cy="340" r="5"/>
+      <circle cx="560" cy="140" r="6"/><circle cx="560" cy="280" r="6"/>
+      <circle cx="650" cy="90" r="5"/><circle cx="650" cy="200" r="5"/><circle cx="650" cy="320" r="5"/>
+    </g>
+    <g fill="#64ffda">
+      <circle cx="720" cy="160" r="6"/><circle cx="720" cy="260" r="6"/>
+    </g>
+    <circle cx="560" cy="140" r="22" fill="url(#n)" opacity=".5"/>
+    <circle cx="720" cy="260" r="26" fill="url(#n)" opacity=".5"/></g>
+    <!-- code brackets accent -->
+    <text x="90" y="120" font-family="JetBrains Mono, monospace" font-size="64" fill="rgba(124,140,255,.18)">{ }</text>
+    <text x="250" y="60" font-family="JetBrains Mono, monospace" font-size="22" fill="rgba(100,255,218,.22)">@Agent</text>
+    <text x="200" y="250" font-family="JetBrains Mono, monospace" font-size="20" fill="rgba(124,140,255,.25)">LLM.invoke()</text>
+  </svg>
+
+  <div class="content">
+    <div class="kicker">// 13+ years · building AI governance &amp; privacy platforms</div>
+    <h1>Technical Architect</h1>
+    <div class="chips">
+      <span class="chip">AI</span>
+      <span class="chip">AI Agents</span>
+      <span class="chip">LLMs</span>
+      <span class="chip alt">Java</span>
+      <span class="chip alt">Spring Boot</span>
+      <span class="chip alt">Microservices</span>
+    </div>
+    <div class="at">at <span class="logo"><img src="truyo_logo.svg" alt="Truyo"></span></div>
+  </div>
+</body></html>

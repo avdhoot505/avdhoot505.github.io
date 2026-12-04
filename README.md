@@ -18,3 +18,10 @@ Open http://localhost:8000
 2. Push these files to its `main` branch.
 3. Repo → Settings → Pages → Source: *Deploy from a branch*, branch `main`, folder `/ (root)`.
 4. Site goes live at https://avdhoot505.github.io in a minute or two.
+
+## LinkedIn banner
+`linkedin-banner/` holds the 1584×396 LinkedIn background image (`linkedin-banner.png`) and its source (`banner.html`).
+To change the text, edit `banner.html` and re-render it:
+```bash
+cd linkedin-banner && "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --hide-scrollbars --force-device-scale-factor=1 --window-size=1584,396 --virtual-time-budget=4000 --screenshot="$PWD/linkedin-banner.png" "file://$PWD/banner.html"
+```
