@@ -5,25 +5,27 @@
 window.PROFILE = {
   githubUser: "avdhoot505",          // used for avatar + live repo list
   name: "Avadhoot Ingwale-Deshmukh",
-  roles: ["Technical Architect", "AI & LLM Integrations", "Java & Spring Boot Microservices", "Cloud-Native: AWS · Azure · GCP"],
+  roles: ["Technical Architect", "AI Governance & AI Risk Management", "AI & LLM Integrations", "Java & Spring Boot Microservices", "Cloud-Native: AWS · Azure · GCP"],
   tagline: "13+ years building enterprise-grade, cloud-native platforms — today leading AI governance and privacy compliance products at Truyo.",
   location: "Pune, Maharashtra, India",
   resumeUrl: "",                      // e.g. "resume.pdf" (drop the PDF in this folder)
 
   about: [
     "I'm a results-driven Technical Architect with 13+ years of hands-on experience delivering enterprise-grade software in fast-paced, cloud-native environments. I specialise in Java 17, Spring Boot microservices, cloud infrastructure (AWS, Azure, GCP) and container orchestration with Docker & Kubernetes.",
-    "At Truyo (an IntraEdge company) I architect AI-driven platforms for privacy compliance and AI governance: LLM-based detection of AI-generated content, compliance and risk policy engines for GDPR/CCPA, secure third-party connectors like Egnyte, and blockchain-backed audit logging.",
+    "At Truyo (an IntraEdge company) I architect AI-driven platforms for privacy compliance and AI governance: AI risk management, AI vendor and AI use-case assessments, AI ethics & responsible-use policies, LLM-based detection of AI-generated content, and compliance engines covering ~43 privacy regulations worldwide — from GDPR and CCPA to India's DPDPA and Brazil's LGPD.",
     "I'm passionate about clean, scalable, secure systems that solve real business problems — and about leading with code, driving technical strategy and mentoring high-performing teams."
   ],
 
   stats: [
     { value: "13+", label: "Years of experience" },
-    { value: "4",   label: "Companies" },
+    { value: "43",  label: "Privacy regulations supported" },
     { value: "🏆",  label: "Top Performer Award 2025" }
   ],
 
   skills: {
-    "AI & LLM":       ["OpenAI API", "GPT models", "Large Language Models", "LangChain", "AI Governance"],
+    "AI Governance":  ["AI Risk Management", "AI Risk Frameworks", "AI Use-Case Assessment", "AI Vendor Assessment", "AI Ethics & Responsible AI", "Agentic AI"],
+    "Privacy & Compliance": ["GDPR", "CCPA / US state laws", "PIPEDA", "DPDPA (India)", "LGPD", "Health data (MHMDA)", "Consent & Preferences"],
+    "AI & LLM":       ["OpenAI API", "GPT models", "Large Language Models", "LangChain", "AI Agents"],
     "Backend":        ["Java 17", "Spring Boot 3", "Microservices", "REST / SOAP APIs", "Kafka", "Spark", "Apache Avro"],
     "Cloud & DevOps": ["AWS (S3, Lambda)", "Azure Blob Storage", "Google Cloud", "Docker", "Kubernetes", "Jenkins", "Bitbucket"],
     "Data & Ops":     ["MySQL", "ElasticSearch", "Blockchain audit trails", "Splunk", "AppDynamics"],
@@ -38,7 +40,10 @@ window.PROFILE = {
       ] },
     { role: "Technical Lead", company: "Truyo | An IntraEdge Company", period: "Oct 2021 — Present · Remote (Arizona, US)",
       points: [
-        "Built AI-driven privacy compliance, risk policy automation and governance features, integrating LLMs (OpenAI / GPT).",
+        "Architected the AI Governance Platform: AI risk management, AI vendor assessment, AI use-case risk & impact assessment, and AI ethics & responsible-use policies, with configurable review and approval workflows.",
+        "Built the AI risk-framework assessment engine, supporting frameworks such as Australia's AI Ethics Principles.",
+        "Delivered regulation coverage for ~43 privacy laws: 26 US states + Puerto Rico, the EU (GDPR), Canada (PIPEDA, Quebec), India (DPDPA), Brazil (LGPD), APAC and the Middle East — including health-data law (Washington MHMDA).",
+        "Built AI-driven privacy compliance and risk policy automation, integrating LLMs (OpenAI / GPT).",
         "Built Compliance Advisor capabilities: cookie banner & tracker detection, privacy policy readiness and compliance alerts.",
         "Developed the NetApp Preference Center and third-party connectors (e.g. Egnyte); blockchain-backed immutable audit trails.",
         "Top Performer Award 2025."
@@ -120,8 +125,12 @@ window.PROFILE = {
   // Live public repos from GitHub are appended automatically below these.
   projects: [
     { name: "Truyo AI Governance Platform", category: "AI", tech: ["Java 17", "Spring Boot", "LLMs", "Kubernetes"],
-      desc: "Enterprise platform for governing AI usage — risk policy automation, compliance workflows and audit trails.",
+      desc: "Enterprise platform for governing AI usage — AI risk management, AI vendor and use-case assessments, AI ethics policies, review/approval workflows and audit trails.",
       live: "https://truyo.com" },
+    { name: "AI Risk Framework & Use-Case Assessments", category: "AI", tech: ["Java", "Spring Boot", "Workflow engine"],
+      desc: "Configurable assessments that score the risk and organisational impact of each AI use case and AI vendor against AI risk frameworks such as Australia's AI Ethics Principles." },
+    { name: "Global Privacy Regulation Engine", category: "Enterprise", tech: ["Java", "Microservices", "MySQL"],
+      desc: "Regulation coverage for ~43 privacy laws — GDPR, CCPA and 25 other US states, PIPEDA, DPDPA, LGPD, PDPA, Thailand PDPA, UAE PDPL and more — driving rights requests and compliance workflows." },
     { name: "Truyo Compliance Advisor", category: "AI", tech: ["Java", "OpenAI", "Microservices"],
       desc: "Cookie banner & tracker detection, privacy policy readiness checks and timely compliance alerts for websites." },
     { name: "NetApp Preference Center", category: "Enterprise", tech: ["Spring Boot", "Microservices", "Cloud"],
